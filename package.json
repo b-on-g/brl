@@ -1,6 +1,6 @@
 {
   "name": "bog_brl_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221164450",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$bog_brl_app",
     "$bog_brl",
@@ -231,9 +235,5 @@
     "$mol_icon_dots_vertical",
     "$mol_icon_dots",
     "$mol_match"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }

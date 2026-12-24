@@ -1,6 +1,6 @@
 {
   "name": "bog_brl_app",
-  "version": "0.0.20261223144404",
+  "version": "0.0.20261224144403",
   "exports": {
     "node": {
       "import": "./node.mjs",
